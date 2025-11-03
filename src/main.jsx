@@ -8,7 +8,7 @@ import "./index.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter basename="/leperroquet-cuisine">
+    <BrowserRouter basename="/leperroquet-cuisine-Neutre">
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<App />} />
